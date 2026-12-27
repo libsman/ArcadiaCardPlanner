@@ -1,2 +1,2 @@
-ArcadiaCardPlanner={Locales={},version="1.0.0"}
+ArcadiaCardPlanner={Locales={},version="1.1.0"}
 SaveVariablesPerCharacter("ArcadiaCardPlannerDB")

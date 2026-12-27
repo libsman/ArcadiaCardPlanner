@@ -1,18 +1,40 @@
-# Release guide
+# Preparing a release
 
-## First release
+## Build and review
 
-Create the Chronicles of Arcadia project using the [description](CURSEFORGE.md) and [square logo](../assets/ArcadiaCardPlanner.png). Add the numeric project ID to the Actions repository variable CURSEFORGE_PROJECT_ID. Place an author upload token in the Actions repository secret CURSEFORGE_API_TOKEN. Do not store it in a file or issue.
+Run these commands from the repository root with the development dependencies installed.
 
-Start with v1.0.0. If the first ZIP was submitted manually, skip automatic upload for that release to avoid duplicates. Subsequent versions can use the normal process below.
+```sh
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -v
+python tools/build_release.py v1.1.0
+```
 
-## Each version
+Use the version in `Core.lua` for the tag. The packager checks every file against the addon folder. For 1.1.0 the player archive is `dist/ArcadiaCardPlanner-1.1.0.zip`.
 
-1. Update Core.lua and the changelog. Push to main. The checks workflow runs the Lua 5.1 and upload tests, builds the ZIP and saves it as an artifact.
-2. Extract the GitHub artifact wrapper once. Attach the inner ArcadiaCardPlanner-X.Y.Z.zip to a GitHub release for the same commit, tagged vX.Y.Z. Review the release notes before publishing.
-3. Publishing the release runs Publish to CurseForge. It checks the version and compares the ZIP with the tagged files before uploading the attached ZIP. A prerelease becomes a beta. A regular release becomes a release.
-4. Check the workflow and CurseForge review status. The upload receipt on the GitHub release prevents repeated uploads. If the receipt is missing after an error, check the project files before retrying.
+Keep the video outside the install ZIP. The [release notes](1.1.0.md), [CurseForge copy](CURSEFORGE.md), [English guide](GUIDE.md) and [German guide](ANLEITUNG.md) match this release. The screenshots in `assets/card-*.png` show the addon with English labels.
 
-Manual dispatch defaults to verification only. It needs an existing published release and its ZIP. It does not check CurseForge credentials. Never submit the same version manually and automatically.
+## Player walkthrough
 
-The upload tooling is adapted from Blackkid's Arcadia Weapon Planner project. The CurseForge game version follows its configuration.
+[Watch the published tutorial on Vimeo](https://vimeo.com/1258162168). Keep this link in the release notes and check the player on the public CurseForge page after saving. Add the two-page quick guide as a separate PDF asset.
+
+The English video runs for 2 minutes and 12 seconds. Attach `ArcadiaCardPlanner-Guide-EN.mp4` separately to the release. A matching SRT and cover JPG can accompany it. The MP4 contains selectable English captions. The materials show an in-game purchase, a preview of the attribute plan and a separate card with completed stats.
+
+| Time | Chapter |
+| --- | --- |
+| 0:00 | Choose four stats |
+| 0:18 | Replace a stat with Transmutation |
+| 0:37 | Fill empty slots with Chance |
+| 0:55 | Compare prices at Asmial |
+| 1:14 | Buy only the missing stone |
+| 1:32 | Unlock stars for a discount |
+| 1:51 | Max out attributes |
+
+## GitHub and CurseForge
+
+1. Run the checks workflow on the intended release commit. Verify the addon ZIP inside the workflow artifact.
+2. Create the release for that commit using the matching version tag. Attach the install ZIP, paste the release notes and add the player walkthrough as a separate asset.
+3. Publishing the release starts **Publish to CurseForge**. The workflow tests the tagged code and checks the named ZIP against it. It uploads the addon ZIP. Additional media stay on GitHub.
+4. Check the workflow receipt and CurseForge status. If the receipt is missing after an error, check the project files before retrying.
+
+Configuration uses the repository variable `CURSEFORGE_PROJECT_ID` and secret `CURSEFORGE_API_TOKEN`. Manual dispatch defaults to verification of an existing release. Avoid duplicate uploads.

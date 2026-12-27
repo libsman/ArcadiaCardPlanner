@@ -1,19 +1,24 @@
-# Arcadia Card Planner
+Choose four stats for your character, see what each monster card already has and check whether another star could save you diamonds. Select **Deck I** and type **/acp** to begin.
 
-Which monster cards are worth upgrading first? Type **/acp**, choose four attributes and save your goals. Start with a physical or magical preset or pick your own combination. Each character keeps their own choices.
+## How to upgrade a monster card
 
-## Plan your next upgrade
+<iframe src="https://player.vimeo.com/video/1258162168?dnt=1" width="640" height="360" style="width: 100%; aspect-ratio: 16/9;" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 
-- **Stars** shows which cards can gain stars with your available materials.
-- **Maximize** ranks matching cards by attribute points gained per diamond. Filter by star level or price.
-- **Attributes** shows which values are missing and how many stones you need to change them.
-- **Shopping list** compares your budget with the full cost, including stones you already own. It never buys anything.
-- **Classic** shows the gold cost of converting older cards to the new system.
+[Watch on Vimeo (English, 2:12)](https://vimeo.com/1258162168) · [Illustrated guide](https://github.com/libsman/ArcadiaCardPlanner/blob/main/docs/GUIDE.md) · [Deutsche Anleitung](https://github.com/libsman/ArcadiaCardPlanner/blob/main/docs/ANLEITUNG.md)
 
-Review the cost and confirm each card individually. Classic conversion is permanent.
+## What does my card need?
 
-## Getting started
+- **Compare stats** in the card book’s colors. Keep matching attributes, fill empty slots with Chance and replace unwanted stats with Transmutation.
+- **Buy only what’s missing** at Asmial. The shopping list on your card counts the stones in your bag and shows the full price for the selected shop tab. Counts update automatically.
+- **Review every change** on one card. After you confirm, the planner applies the listed changes one at a time. Buying stones and applying them have separate confirmations.
+- **Check the next star** for required kills, copies to dismantle and an estimate of the new diamond price. You can max out all four attributes before five stars. Your star level stays the same.
 
-Install ArcadiaCardPlanner in interface/AddOns and open **/acp**. Version 1.0.0 supports Deck I and 11 languages. No other addon is required.
+Open **All lists** to compare cards by points per diamond, plan a Reward Coin budget or review Classic cards. Converting a Classic card is permanent.
+
+## Installation
+
+Extract the ArcadiaCardPlanner folder into `interface/AddOns`, reload the interface and type **/acp**. Your goals are saved per character.
+
+Version 1.1.0 supports Deck I and 11 languages. No other addon is required.
 
 An independent community addon by Blackkid for Chronicles of Arcadia.

@@ -1,23 +1,35 @@
-<img src="assets/ArcadiaCardPlanner.png" alt="Golden cards with an emerald dragon" width="144">
+<img src="assets/ArcadiaCardPlanner.png" alt="Golden cards with an emerald dragon" width="112">
 
 # Arcadia Card Planner
 
-Which monster cards are worth upgrading first? Type **/acp**, choose four attributes and save your goals. Start with a physical or magical preset or pick your own combination. Each character keeps their own choices.
+Type **/acp**, choose four stats and see what each monster card still needs. Follow one card from its first empty slot to its maximum values, or compare the cost of upgrading your collection.
 
-## Plan your next upgrade
+[CurseForge](https://www.curseforge.com/chronicles-of-arcadia/addons/arcadia-card-planner) · [GitHub releases](https://github.com/libsman/ArcadiaCardPlanner/releases/latest) · [Player guide](docs/GUIDE.md) · [Deutsche Anleitung](docs/ANLEITUNG.md) · [Changes](ArcadiaCardPlanner/CHANGELOG.md)
 
-- **Stars** shows which cards can gain stars with your available materials.
-- **Maximize** ranks matching cards by attribute points gained per diamond. Filter by star level or price.
-- **Attributes** shows which values are missing and how many stones you need to change them.
-- **Shopping list** compares your budget with the full cost, including stones you already own. It never buys anything.
-- **Classic** shows the gold cost of converting older cards to the new system.
+[Watch the English tutorial (2:12)](https://vimeo.com/1258162168) · [Quick guide (PDF, DE/EN)](https://github.com/libsman/ArcadiaCardPlanner/releases/download/v1.1.0/ArcadiaCardPlanner-1.1.0-DE-EN.pdf)
 
-Review the cost and confirm each card individually. Classic conversion is permanent.
+![Zerdeon's Laborer has two stars. Unlocking the third could reduce the price of maxing its attributes from 1,200 to about 900 diamonds.](assets/card-overview.png)
 
-## Getting started
+## Your first card
 
-Install ArcadiaCardPlanner in interface/AddOns and open **/acp**. Version 1.0.0 supports Deck I and 11 languages. No other addon is required.
+1. Extract the release ZIP into `interface/AddOns`. Check that `ArcadiaCardPlanner/ArcadiaCardPlanner.toc` sits directly inside it. Reload the interface.
+2. Select **Deck I** in the card book. Type **/acp**, choose four attributes and save. You can change them later under **Desired stats**.
+3. Search for a card. **Keep** marks a match. **Chance** fills an empty slot. **Transmutation** replaces an unwanted stat.
+4. Missing a stone? Open **Shopping list** on the card, then open Asmial’s shop. Preview the amount and confirm the purchase separately from the attribute changes.
+5. Check the next star before spending diamonds. A star can lower the cost of **Max out attributes**. Maxing raises the four values and leaves your stars unchanged.
 
-An independent community addon by Blackkid for Chronicles of Arcadia.
+**4/4** means all four desired attributes are present. A value of **5.8 / 15.0** can still grow, even on a 4/4 card.
 
-[Download](https://github.com/libsman/ArcadiaCardPlanner/releases/latest) · [Changelog](ArcadiaCardPlanner/CHANGELOG.md) · [Release guide](docs/RELEASING.md) · [GPL v3](LICENSE)
+## Video walkthrough
+
+[![Watch the guide to monster cards in English](assets/tutorial-en.jpg)](https://vimeo.com/1258162168)
+
+Choose four stats, buy just the missing stone and compare two ways to pay for a star. [Watch on Vimeo with English subtitles](https://vimeo.com/1258162168).
+
+## Compare cards
+
+Open **All lists** to browse Classic conversions, attribute changes, stars and cost per upgrade. The collection shopping list is an estimate. Only a selected card can buy missing stones. Classic conversion is permanent.
+
+Version 1.1.0 supports English, German, French, Spanish, Polish, Russian, Turkish, Japanese, Korean, Simplified Chinese and Traditional Chinese. No other addon is required.
+
+An independent Chronicles of Arcadia addon by Blackkid. [GPL v3](LICENSE) · [Release guide](docs/RELEASING.md)
