@@ -2,7 +2,7 @@ Choose four stats for your character, see what each monster card already has and
 
 ## How to upgrade a monster card
 
-<iframe src="https://player.vimeo.com/video/1258162168?dnt=1" width="640" height="360" style="width: 100%; aspect-ratio: 16/9;" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+[![Watch the English video guide to Arcadia Card Planner on Vimeo](https://raw.githubusercontent.com/libsman/ArcadiaCardPlanner/v1.1.0/assets/tutorial-en.jpg)](https://vimeo.com/1258162168)
 
 [Watch on Vimeo (English, 2:12)](https://vimeo.com/1258162168) · [Illustrated guide](https://github.com/libsman/ArcadiaCardPlanner/blob/main/docs/GUIDE.md) · [Deutsche Anleitung](https://github.com/libsman/ArcadiaCardPlanner/blob/main/docs/ANLEITUNG.md)
 

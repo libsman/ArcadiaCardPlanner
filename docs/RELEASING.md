@@ -16,7 +16,9 @@ Keep the video outside the install ZIP. The [release notes](1.1.0.md), [CurseFor
 
 ## Player walkthrough
 
-[Watch the published tutorial on Vimeo](https://vimeo.com/1258162168). Keep this link in the release notes and check the player on the public CurseForge page after saving. Add the two-page quick guide as a separate PDF asset.
+[Watch the published tutorial on Vimeo](https://vimeo.com/1258162168). Keep this link in the release notes and attach the two-page quick guide as a separate PDF.
+
+On CurseForge, link the tutorial cover and the text below it to the public Vimeo page. The author preview plays Vimeo embeds, but the public page removes them. After saving, open the public project page and follow the cover to verify playback. Check the [supported embed domains](https://support.curseforge.com/support/solutions/articles/9000284625-supported-html-tags-css-for-project-descriptions) before switching players.
 
 The English video runs for 2 minutes and 12 seconds. Attach `ArcadiaCardPlanner-Guide-EN.mp4` separately to the release. A matching SRT and cover JPG can accompany it. The MP4 contains selectable English captions. The materials show an in-game purchase, a preview of the attribute plan and a separate card with completed stats.
 
